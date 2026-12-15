@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+  <channel>
+    <title>开心方向盘</title>
+    <link>https://weicun581.github.io/</link>
+    <description>梁爽、程鸣的开心方向盘，自动剪辑去广告版</description>
+    <language>zh-CN</language>
+    <itunes:author>weicun581</itunes:author>
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:summary>梁爽、程鸣的开心方向盘，自动剪辑去广告版</itunes:summary>
+    <item>
+      <title>开心方向盘 2026-12-11 下半场</title>
+      <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-11_end.mp3" length="15121013" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-11_end.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 01:00:00 GMT</pubDate>
+      <itunes:title>开心方向盘 2026-12-11 下半场</itunes:title>
+    </item>
+    <item>
+      <title>开心方向盘 2026-12-11 上半场</title>
+      <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-11_start.mp3" length="15841013" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-11_start.mp3</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <itunes:title>开心方向盘 2026-12-11 上半场</itunes:title>
+    </item>
+    <item>
+      <title>开心方向盘 2026-12-10 下半场</title>
+      <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-10_end.mp3" length="15121013" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-10_end.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 01:00:00 GMT</pubDate>
+      <itunes:title>开心方向盘 2026-12-10 下半场</itunes:title>
+    </item>
+    <item>
+      <title>开心方向盘 2026-12-10 上半场</title>
+      <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-10_start.mp3" length="15841013" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2026-12-10_start.mp3</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <itunes:title>开心方向盘 2026-12-10 上半场</itunes:title>
+    </item>
+  </channel>
+</rss>
