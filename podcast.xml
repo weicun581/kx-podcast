@@ -79,6 +79,13 @@
       <itunes:title>开心方向盘 2025-12-09 上半场</itunes:title>
     </item>
     <item>
+      <title>开心方向盘 2025-12-08 下半场</title>
+      <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2025-12-08_end.mp3" length="15121013" type="audio/mpeg" />
+      <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2025-12-08_end.mp3</guid>
+      <pubDate>Mon, 08 Dec 2025 01:00:00 GMT</pubDate>
+      <itunes:title>开心方向盘 2025-12-08 下半场</itunes:title>
+    </item>
+    <item>
       <title>开心方向盘 2025-12-08 上半场</title>
       <enclosure url="https://github.com/weicun581/kx-podcast/releases/download/podcast/2025-12-08_start.mp3" length="15840725" type="audio/mpeg" />
       <guid isPermaLink="false">https://github.com/weicun581/kx-podcast/releases/download/podcast/2025-12-08_start.mp3</guid>
